@@ -1,0 +1,43 @@
+{
+	"name": "Nodecode AI",
+	"version": "1.0.0",
+	"author_username": "foresight-labs",
+	"release_date": "2026-12-08",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/nodecode-ai/bludit-nodecode/releases/download/v1.0.0/nodecode-ai.zip",
+	"demo_url": "",
+	"information_url": "https://github.com/nodecode-ai/bludit-nodecode",
+	"description": "Admin-only AI writing, proofreading, and SEO metadata assistant for Bludit, powered by Nodecode Cyber v1 (Foresight Labs, based in the EU) with Zero Data Retention. Works in EasyMDE, TinyMCE, and the plain editor without exposing your API key to the browser.",
+	"features": {
+		"0": "In-editor assistant for drafting Markdown, proofreading, expanding outlines, summarizing, and custom prompts",
+		"1": "One-click SEO meta description and tag generation applied directly to Bludit page fields",
+		"2": "Standalone admin workbench with live connection testing against api.nodecode.ai/v1/models",
+		"3": "Strict administrator-only role enforcement, native Bludit CSRF checks, and pinned HTTPS with redirects disabled",
+		"4": "Zero external PHP dependencies with English, German, Spanish, and Russian translations"
+	},
+	"description_de": "KI-Assistent nur für Administratoren zum Schreiben, Korrigieren und Erzeugen von SEO-Metadaten in Bludit auf Basis von Nodecode Cyber v1 (Foresight Labs, Sitz in der EU) mit Zero Data Retention. Funktioniert in EasyMDE, TinyMCE und im Standard-Editor, ohne den API-Schlüssel an den Browser zu senden.",
+	"features_de": {
+		"0": "Assistent direkt im Editor für Markdown-Entwürfe, Lektorat, Ausbau von Notizen, Zusammenfassungen und eigene Prompts",
+		"1": "Ein-Klick-Erzeugung von SEO-Meta-Beschreibung und Tags direkt in die Bludit-Seitenfelder",
+		"2": "Eigene Admin-Workbench mit Live-Verbindungstest gegen api.nodecode.ai/v1/models",
+		"3": "Strikte Administrator-Rollenprüfung, native Bludit-CSRF-Prüfung und fixiertes HTTPS ohne Weiterleitungen",
+		"4": "Keine externen PHP-Abhängigkeiten mit Übersetzungen auf Englisch, Deutsch, Spanisch und Russisch"
+	},
+	"description_es": "Asistente de IA solo para administradores para redactar, corregir y generar metadatos SEO en Bludit, impulsado por Nodecode Cyber v1 (Foresight Labs, con sede en la UE) con Zero Data Retention. Funciona en EasyMDE, TinyMCE y el editor estándar sin exponer tu clave API al navegador.",
+	"features_es": {
+		"0": "Asistente integrado en el editor para redactar Markdown, corregir, ampliar notas, resumir y ejecutar prompts personalizados",
+		"1": "Generación en un clic de meta descripción SEO y etiquetas aplicadas directamente a los campos de Bludit",
+		"2": "Banco de trabajo de administración con prueba de conexión en vivo contra api.nodecode.ai/v1/models",
+		"3": "Control estricto de rol administrador, validación CSRF nativa de Bludit y HTTPS fijado sin redirecciones",
+		"4": "Sin dependencias PHP externas e incluye traducciones en inglés, alemán, español y ruso"
+	},
+	"description_ru": "ИИ-ассистент только для администраторов для написания, редактуры и генерации SEO-метаданных в Bludit на базе Nodecode Cyber v1 (Foresight Labs, компания в ЕС) с Zero Data Retention. Работает в EasyMDE, TinyMCE и стандартном редакторе без передачи API-ключа в браузер.",
+	"features_ru": {
+		"0": "Ассистент прямо в редакторе для черновиков Markdown, вычитки, развития заметок, резюме и своих запросов",
+		"1": "Генерация SEO-описания и тегов в один клик с подстановкой прямо в поля страницы Bludit",
+		"2": "Отдельная админ-панель с проверкой подключения к api.nodecode.ai/v1/models в реальном времени",
+		"3": "Строгая проверка роли администратора, штатная CSRF-защита Bludit и фиксированный HTTPS без редиректов",
+		"4": "Без внешних PHP-зависимостей и с переводами на английский, немецкий, испанский и русский языки"
+	}
+}
