@@ -1,0 +1,18 @@
+{
+	"name": "security.txt",
+	"version": "1.0.0",
+	"author_username": "ello-lithuania",
+	"release_date": "2026-12-11",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/ello-lithuania/bludit-security-txt/archive/refs/tags/v1.0.0.zip",
+	"demo_url": "",
+	"information_url": "https://github.com/ello-lithuania/bludit-security-txt",
+	"description": "Publishes <code>/.well-known/security.txt</code> (RFC 9116) on your site, so security researchers know how to report a vulnerability. Everything is set in the admin panel, no files to edit.",
+	"features": {
+		"0": "Contact, expiry date, preferred languages, policy, encryption key, acknowledgments and hiring links",
+		"1": "Plain e-mail addresses are turned into <code>mailto:</code> links, invalid values are left out",
+		"2": "Warns you 30 days before the file expires",
+		"3": "No external requests. Tested with Bludit 3.22 and PHP 8.3"
+	}
+}
