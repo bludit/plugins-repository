@@ -1,11 +1,11 @@
 {
 	"name": "security.txt",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"author_username": "ello-lithuania",
 	"release_date": "2026-12-11",
 	"license": "MIT",
 	"price_usd": "0",
-	"download_url": "https://github.com/ello-lithuania/bludit-security-txt/archive/refs/tags/v1.0.0.zip",
+	"download_url": "https://github.com/ello-lithuania/bludit-security-txt/archive/refs/tags/v1.0.1.zip",
 	"demo_url": "",
 	"information_url": "https://github.com/ello-lithuania/bludit-security-txt",
 	"description": "Publishes <code>/.well-known/security.txt</code> (RFC 9116) on your site, so security researchers know how to report a vulnerability. Everything is set in the admin panel, no files to edit.",
