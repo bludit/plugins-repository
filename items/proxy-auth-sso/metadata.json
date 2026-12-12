@@ -1,0 +1,11 @@
+{
+	"name": "Proxy Auth SSO",
+	"version": "1.0.0",
+	"author_username": "codingismynewgaming",
+	"release_date": "2026-12-12",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/codingismynewgaming/bludit-proxy-auth-sso/releases/download/v1.0.0/proxy-auth-sso-1.0.0.zip",
+	"information_url": "https://github.com/codingismynewgaming/bludit-proxy-auth-sso",
+	"description": "Logs you into the admin area when your reverse proxy (Tinyauth, Authelia, Authentik, oauth2-proxy) has already authenticated you. Uses an identity header, a shared secret and an email allow list."
+}
