@@ -1,0 +1,39 @@
+{
+	"name": "Daily Tarot Card",
+	"version": "1.0.0",
+	"author_username": "taros-tarot",
+	"release_date": "2026-12-14",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/TaroSchenker/bludit-taros-tarot/releases/latest",
+	"demo_url": "https://tarostarot.com/daily-tarot",
+	"information_url": "https://github.com/TaroSchenker/bludit-taros-tarot",
+	"description": "Display a 100% offline 78-card Rider-Waite-Smith daily tarot card widget in your Bludit sidebar. All 22 Major Arcana and 56 Minor Arcana cards, upright and reversed keywords, and core meanings are bundled locally in JSON with zero external API requests, zero CDNs, and zero accounts required.",
+	"features": {
+		"0": "100% standalone and offline: bundles all 78 Rider-Waite-Smith cards locally in data/cards.json with zero external requests or tracking.",
+		"1": "Server-side deterministic UTC daily card draw renders immediately in PHP even when JavaScript is disabled.",
+		"2": "Optional progressive-enhancement Draw Another Card button for instant client-side shuffles.",
+		"3": "Configurable in the Bludit Admin Panel: custom widget title, Midnight Indigo dark or Warm Parchment light theme, reversed card toggle, and shuffle toggle."
+	},
+	"description_de": "Zeigt ein vollständig offline arbeitendes Rider-Waite-Smith-Tageskarten-Widget mit allen 78 Tarotkarten in der Bludit-Seitenleiste an. Alle 22 Großen und 56 Kleinen Arkana samt Schlüsselwörtern und Bedeutungen sind lokal gespeichert – ohne externe APIs, ohne CDN und ohne Konto.",
+	"features_de": {
+		"0": "100 % eigenständig und offline: alle 78 Rider-Waite-Smith-Karten lokal in data/cards.json ohne externe Anfragen.",
+		"1": "Serverseitige deterministische UTC-Tageskarte wird direkt in PHP gerendert, auch ohne JavaScript.",
+		"2": "Optionaler Button zum sofortigen clientseitigen Mischen weiterer Karten.",
+		"3": "Im Bludit-Admin konfigurierbar: eigener Titel, dunkles oder helles Theme, umgekehrte Karten und Misch-Button umschaltbar."
+	},
+	"description_es": "Muestra un widget de carta diaria del tarot Rider-Waite-Smith 100 % offline con las 78 cartas en la barra lateral de Bludit. Incluye los 22 Arcanos Mayores y 56 Menores con palabras clave y significados al derecho e invertidos almacenados localmente, sin APIs externas ni CDN.",
+	"features_es": {
+		"0": "100 % autónomo y offline: incluye las 78 cartas Rider-Waite-Smith localmente en data/cards.json sin peticiones externas.",
+		"1": "Carta diaria determinista por fecha UTC renderizada en PHP incluso sin JavaScript.",
+		"2": "Botón opcional para sacar otra carta al instante desde el navegador.",
+		"3": "Configurable desde el panel de Bludit: título, tema oscuro o claro, cartas invertidas y botón de barajar."
+	},
+	"description_ru": "Отображает полностью автономный офлайн-виджет ежедневной карты Таро Райдера — Уэйта (все 78 карт) в боковой панели Bludit. Все 22 Старших и 56 Младших Арканов с прямыми и перевёрнутыми значениями хранятся локально в JSON без внешних API и CDN.",
+	"features_ru": {
+		"0": "100 % автономно и офлайн: все 78 карт Таро хранятся локально в data/cards.json без внешних запросов.",
+		"1": "Детерминированная ежедневная карта по UTC рендерится на стороне PHP даже без JavaScript.",
+		"2": "Опциональная кнопка мгновенного случайного выбора новой карты в браузере.",
+		"3": "Настройки в админ-панели Bludit: заголовок, тёмная или светлая тема, перевёрнутые карты и кнопка перемешивания."
+	}
+}
