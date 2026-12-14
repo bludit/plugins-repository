@@ -1,35 +1,44 @@
 {
 	"name": "Bludit Plugin Comments",
-	"version": "1.3.1",
+	"version": "1.4.1",
 	"author_username": "green-effect",
-	"release_date": "2026-04-28",
+	"release_date": "2026-12-14",
 	"license": "CC BY-SA 4.0",
 	"price_usd": "0",
-	"download_url": "https://github.com/GreenEffect/bludit-plugin-comments/archive/refs/tags/v1.3.1.zip",
+	"download_url": "https://github.com/GreenEffect/bludit-plugin-comments/archive/refs/tags/v1.4.1.zip",
 	"demo_url": "",
 	"information_url": "https://www.green-effect.fr",
-	"description": "Comment plugin for Bludit 3.x with moderation workflow, ALTCHA anti-spam verification, alert email with custom SMTP, CSRF protection, configurable length validation, and front-end pagination.",
+	"description": "Comment plugin for Bludit 3.x with moderation, ALTCHA anti-spam, CSRF protection, email notifications through your own SMTP server, and an interface in English, French, Czech and German.",
 	"features": {
-		"0": "Per-page comment control: enable or disable comments globally in plugin settings, then override behavior directly from each page editor when needed.",
-		"1": "Complete moderation workflow: incoming comments can be held for review, approved for public display, deleted individually, or fully cleared from the moderation panel.",
-		"2": "Built-in spam and form security: ALTCHA verification helps block automated submissions, while CSRF token checks protect front-end form requests.",
-		"3": "Configurable content validation: define minimum and maximum comment length limits to keep discussions readable and reduce low-quality or abusive submissions.",
-		"4": "Performance and abuse controls: IP-based rate limiting (cooldown between submissions) and configurable front-end pagination improve stability on high-traffic pages.",
-		"5": "Option to enable SMTP configuration and email notification for comment publication."
+		"0": "Per-page comment control: turn comments on or off from the Pages tab (with search and bulk actions) or from the page editor, and choose whether new pages have comments enabled by default.",
+		"1": "Complete moderation workflow: hold new comments for review, publish or delete them one by one, or clear a whole page from the moderation panel.",
+		"2": "Built-in spam and form security: ALTCHA verification (single-use, expiring challenges) blocks automated submissions, CSRF tokens protect the forms, and admin actions check the user's role.",
+		"3": "Configurable validation: minimum and maximum comment length, and an IP-based cooldown between two comments.",
+		"4": "Email notifications through your own SMTP server: the administrator is alerted of every new comment, and visitors can subscribe to new comments on a page, with a one-click unsubscribe link.",
+		"5": "Display options: front-end pagination, comment order, custom date format, and a comment block that adapts to your theme.",
+		"6": "Interface in English, French, Czech and German, following the site language."
 	},
-	"description_de": "",
+	"description_de": "Kommentar-Plugin für Bludit 3.x mit Moderation, ALTCHA-Spamschutz, CSRF-Schutz, E-Mail-Benachrichtigungen über einen eigenen SMTP-Server und einer Oberfläche auf Englisch, Französisch, Tschechisch und Deutsch.",
 	"features_de": {
+		"0": "Kommentare pro Seite steuern: Kommentare im Tab „Seiten“ (mit Suche und Sammelaktionen) oder im Seiteneditor ein- und ausschalten und festlegen, ob neue Seiten standardmäßig Kommentare haben.",
+		"1": "Vollständige Moderation: neue Kommentare zur Prüfung zurückhalten, einzeln veröffentlichen oder löschen oder alle Kommentare einer Seite im Moderationsbereich entfernen.",
+		"2": "Integrierter Spam- und Formularschutz: Die ALTCHA-Prüfung (einmalig verwendbare, ablaufende Aufgaben) blockiert automatisierte Einsendungen, CSRF-Token schützen die Formulare, und Verwaltungsaktionen prüfen die Benutzerrolle.",
+		"3": "Konfigurierbare Prüfung: Mindest- und Höchstlänge der Kommentare sowie eine Wartezeit pro IP-Adresse zwischen zwei Kommentaren.",
+		"4": "E-Mail-Benachrichtigungen über einen eigenen SMTP-Server: Der Administrator wird über jeden neuen Kommentar informiert, und Besucher können neue Kommentare einer Seite abonnieren, mit Abmeldung per Klick.",
+		"5": "Anzeigeoptionen: Seitennavigation der Kommentare, Reihenfolge, eigenes Datumsformat und ein Kommentarblock, der sich an das Theme anpasst.",
+		"6": "Oberfläche auf Englisch, Französisch, Tschechisch und Deutsch, je nach Sprache der Website."
 	},
 	"description_es": "",
 	"features_es": {
 	},
-	"description_ru": "Комментарии с функциями модерации, проверкой на антиспам ALTCHA, оповещениями по email с настраиваемым SMTP, защитой CSRF, проверкой длины комментариев и разбивкой на страницы в интерфейсе.",
+	"description_ru": "Плагин комментариев для Bludit 3.x с модерацией, антиспам-проверкой ALTCHA, защитой CSRF, уведомлениями по электронной почте через собственный SMTP-сервер и интерфейсом на английском, французском, чешском и немецком языках.",
 	"features_ru": {
-		"0": "Управление комментариями для каждой страницы: включите или отключите комментарии глобально в настройках плагина, а затем, при необходимости, переопределите поведение непосредственно в редакторе для каждой страницы.",
-		"1": "Полностью рабочий процесс модерации: поступающие комментарии могут быть отложены для проверки, одобрены для публичного показа, удалены по отдельности или полностью удалены — всё управление из панели модерации.",
-		"2": "Встроенная защита от нежелательной активности и спама: проверка ALTCHA помогает блокировать автоматическую отправку, в то время как проверка токенов CSRF защищает запросы к формам в интерфейсе сайта.",
-		"3": "Настраиваемая проверка содержимого: определите минимальные и максимальные ограничения по длине комментариев, чтобы обеспечить читаемость обсуждений и сократить количество некачественных или оскорбительных материалов.",
-		"4": "Контроль производительности и злоупотреблений: ограничение скорости отправки комментариев на основе IP (время ожидания между отправками) и настраиваемая разбивка на страницы в интерфейсе сайта повышают стабильность работы на страницах с высоким трафиком.",
-		"5": "Возможность включить настройку SMTP и уведомление по электронной почте о публикации комментариев."
+		"0": "Управление комментариями для каждой страницы: включайте и отключайте комментарии на вкладке «Страницы» (с поиском и массовыми действиями) или в редакторе страницы, а также выберите, будут ли комментарии включены по умолчанию для новых страниц.",
+		"1": "Полный процесс модерации: новые комментарии можно отложить для проверки, публиковать или удалять по одному либо удалить все комментарии страницы из панели модерации.",
+		"2": "Встроенная защита от спама и атак на формы: проверка ALTCHA (одноразовые задания с ограниченным сроком действия) блокирует автоматическую отправку, токены CSRF защищают формы, а действия в панели администратора проверяют роль пользователя.",
+		"3": "Настраиваемая проверка: минимальная и максимальная длина комментария и задержка между двумя комментариями с одного IP-адреса.",
+		"4": "Уведомления по электронной почте через собственный SMTP-сервер: администратор получает письмо о каждом новом комментарии, а посетители могут подписаться на новые комментарии к странице и отписаться одним щелчком.",
+		"5": "Параметры отображения: постраничный вывод комментариев, порядок сортировки, собственный формат даты и блок комментариев, который адаптируется к теме оформления.",
+		"6": "Интерфейс на английском, французском, чешском и немецком языках в зависимости от языка сайта."
 	}
 }
