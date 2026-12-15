@@ -1,0 +1,39 @@
+{
+	"name": "Bulk Beef Share & Freezer Calculator",
+	"version": "1.0.0",
+	"author_username": "halfacowclub",
+	"release_date": "2026-12-15",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/TaroSchenker/bludit-halfacowclub/releases/latest",
+	"demo_url": "https://halfacowclub.com/calculators/yield",
+	"information_url": "https://github.com/TaroSchenker/bludit-halfacowclub",
+	"description": "Display a 100% standalone, offline US bulk beef share (1/8, 1/4, 1/2, whole cow), hanging-to-packaged yield (62.5%), cut breakdown, and chest/upright freezer space calculator widget in your Bludit sidebar or page hook. Zero external API requests, zero CDNs, and zero accounts required.",
+	"features": {
+		"0": "100% standalone and offline: deterministic hanging-to-packaged yield (62.5%), cut breakdown, and freezer math run locally with zero external requests.",
+		"1": "Covers eighth, quarter, half, and whole cow shares with editable hanging weight, hanging $/lb, butcher processing $/lb, and slaughter fee inputs.",
+		"2": "Estimates chest and upright freezer capacity (35 lb/cu ft plus 20% organization buffer) alongside ground beef, steaks, roasts, other cuts, and bones/organs.",
+		"3": "Configurable in the Bludit Admin Panel: custom widget title, default share size, default ranch pricing, Warm Ranch Cream light or Deep Forest dark theme, and sidebar/page hook placement."
+	},
+	"description_de": "Zeigt einen vollständig eigenständigen Offline-Rechner für Rindfleisch-Anteile (1/8, 1/4, 1/2, Ganz), Schlachtgewicht-Ausbeute (62,5 %), Teilstücke und Gefrierschrank-Größe in der Bludit-Seitenleiste an – ohne externe APIs, ohne CDN und ohne Konto.",
+	"features_de": {
+		"0": "100 % eigenständig und offline: deterministische Ausbeute- (62,5 %), Zuschnitt- und Gefrierschrank-Berechnung ohne externe Anfragen.",
+		"1": "Unterstützt Achtel-, Viertel-, Halb- und Ganzrind-Anteile mit anpassbarem Schlachtgewicht, Kilopreis, Verarbeitung und Schlachtgebühr.",
+		"2": "Berechnet benötigten Platz in Gefriertruhe und Gefrierschrank sowie Hackfleisch, Steaks, Braten und weitere Teilstücke.",
+		"3": "Im Bludit-Admin konfigurierbar: Titel, Standard-Anteil, Preisvorgaben, helles oder dunkles Theme und Widget-Position."
+	},
+	"description_es": "Muestra una calculadora 100 % autónoma y offline de porciones de carne de res a granel (1/8, 1/4, 1/2, vaca entera), rendimiento en canal a empacado (62,5 %), desglose de cortes y espacio de congelador en la barra lateral de Bludit, sin APIs externas ni CDN.",
+	"features_es": {
+		"0": "100 % autónoma y offline: toda la matemática de rendimiento (62,5 %), cortes y congelador se ejecuta localmente sin peticiones externas.",
+		"1": "Admite porciones de octavo, cuarto, mitad y vaca entera con peso en canal, precio por libra, procesamiento y tarifa de sacrificio editables.",
+		"2": "Calcula capacidad recomendada de congelador horizontal o vertical junto con carne molida, cortes finos, asados y huesos.",
+		"3": "Configurable en el panel de Bludit: título, porción predeterminada, tarifas de granja, tema claro u oscuro y ubicación."
+	},
+	"description_ru": "Отображает полностью автономный офлайн-калькулятор долей фермерской говядины (1/8, 1/4, 1/2, целая туша), выхода упакованного мяса (62,5%), разбивки отрубов и объёма морозильной камеры в боковой панели Bludit без внешних API и CDN.",
+	"features_ru": {
+		"0": "100% автономно и офлайн: расчёты выхода (62,5%), отрубов и морозильника выполняются локально без внешних запросов.",
+		"1": "Поддержка долей 1/8, 1/4, 1/2 и целой туши с настройкой убойного веса, цены за фунт, разделки и убоя.",
+		"2": "Расчёт объёма ларя и вертикального морозильника, а также фарша, стейков, жаркого и костей.",
+		"3": "Настройка в панели Bludit: заголовок, доля и цены по умолчанию, светлая или тёмная тема и позиция виджета."
+	}
+}
