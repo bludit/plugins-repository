@@ -1,0 +1,35 @@
+{
+	"name": "Nutrition Panel",
+	"version": "1.0.0",
+	"author_username": "biomixa",
+	"release_date": "2026-12-17",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/biomixa/bludit-nutrition-panel/releases/download/v1.0.0/nutrition-panel.zip",
+	"demo_url": "",
+	"information_url": "https://github.com/biomixa/bludit-nutrition-panel",
+	"description": "Turns one line of text in a page, such as <code>[nutrition serving=\"1 bar\" calories=\"180\" fat=\"7\"]</code>, into a nutrition table with percent Daily Values. Made for recipe blogs and small food makers.",
+	"features": {
+		"0": "14 nutrients plus calories; only the values you type are shown.",
+		"1": "Type amounts per serving, or recipe totals that the plugin divides by the number of servings.",
+		"2": "Settings for the table title, percent Daily Values and built-in style. No JavaScript, no external requests."
+	},
+	"description_de": "Macht aus einer Textzeile in einer Seite, zum Beispiel <code>[nutrition serving=\"1 bar\" calories=\"180\" fat=\"7\"]</code>, eine Nährwerttabelle mit Prozent der US-Tageswerte (Daily Values). Für Rezeptblogs und kleine Lebensmittelhersteller. Die Tabelle erscheint auf Englisch.",
+	"features_de": {
+		"0": "14 Nährstoffe und Kalorien; angezeigt wird nur, was Sie eintragen.",
+		"1": "Werte pro Portion oder Summen für das ganze Rezept, die das Plugin durch die Portionen teilt.",
+		"2": "Einstellungen für Titel, Prozentwerte und Stil. Kein JavaScript, keine externen Anfragen."
+	},
+	"description_es": "Convierte una línea de texto de una página, como <code>[nutrition serving=\"1 bar\" calories=\"180\" fat=\"7\"]</code>, en una tabla nutricional con porcentajes de los valores diarios de EE. UU. Para blogs de recetas y pequeños productores de alimentos. La tabla se muestra en inglés.",
+	"features_es": {
+		"0": "14 nutrientes y calorías; solo se muestran los valores que escribes.",
+		"1": "Cantidades por porción, o totales de la receta que el plugin divide entre las porciones.",
+		"2": "Ajustes para el título, los porcentajes y el estilo. Sin JavaScript ni peticiones externas."
+	},
+	"description_ru": "Превращает строку текста на странице, например <code>[nutrition serving=\"1 bar\" calories=\"180\" fat=\"7\"]</code>, в таблицу пищевой ценности с процентами дневной нормы США. Для блогов с рецептами и небольших производителей еды. Таблица выводится на английском.",
+	"features_ru": {
+		"0": "14 нутриентов и калории; показаны только те значения, которые вы ввели.",
+		"1": "Значения на порцию или итоги на весь рецепт: плагин сам делит их на число порций.",
+		"2": "Настройки заголовка, процентов и стиля. Без JavaScript и внешних запросов."
+	}
+}
