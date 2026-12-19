@@ -1,0 +1,16 @@
+{
+  "name": "Stapleport",
+  "version": "1.0.1",
+  "author_username": "stapleport",
+  "release_date": "2026-12-19",
+  "license": "ISC",
+  "price_usd": "0",
+  "download_url": "https://github.com/ZWJKFLC/bludit-stapleport/releases/download/v1.0.1/bludit-stapleport.zip",
+  "information_url": "https://github.com/ZWJKFLC/bludit-stapleport",
+  "description": "Let readers send a fixed tip after a post. The checkout runs on your site and verifies payment on the server. Requires PHP 8.2+, PDO SQLite, cURL and environment settings.",
+  "features": {
+    "0": "Supports USD and EUR tips, with USDT settlement on BNB Smart Chain.",
+    "1": "Accept wallet or QR payments without custody of the reader's keys.",
+    "2": "Try the checkout with free test coins on a separate network."
+  }
+}
