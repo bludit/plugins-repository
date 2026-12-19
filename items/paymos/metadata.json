@@ -1,0 +1,39 @@
+{
+	"name": "Paymos",
+	"version": "1.0.0",
+	"author_username": "paymos-dev",
+	"release_date": "2026-12-19",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/Paymos-labs/bludit-paymos/releases/download/v1.0.0/paymos-1.0.0.zip",
+	"demo_url": "",
+	"information_url": "https://paymos.io/docs/overview",
+	"description": "Accept crypto payments in Bludit with zero Composer dependencies. Embed verified Paymos Checkout buttons via <code>[paymos]</code> shortcodes, create signed invoices over HMAC-SHA256, and verify <code>X-Webhook-Signature</code> callbacks in constant time across USDT, USDC, USD1, DAI, and gold-backed XAUT on 13 mainnet networks.",
+	"features": {
+		"0": "Zero runtime dependencies (pure PHP 8.1+ stdlib) with Bludit 3.15/3.16 autoloading and localized EN/DE/ES/RU admin UI.",
+		"1": "Safe <code>[paymos invoice=\"...\"]</code> and <code>[paymos url=\"...\"]</code> shortcodes validated strictly against <code>checkout.paymos.io</code> and <code>pay.paymos.io</code>.",
+		"2": "Built-in webhook endpoint with constant-time HMAC-SHA256 verification, dual-secret rotation, bounded body streaming, and RFC 9457 ProblemDetails errors.",
+		"3": "Supports 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 deposit networks (1.0% processing fee, 0% Paymos withdrawal commission)."
+	},
+	"description_de": "Akzeptiere Krypto-Zahlungen in Bludit ohne Composer-Abhängigkeiten. Binde geprüfte Paymos-Checkout-Buttons per <code>[paymos]</code>-Shortcode ein, erstelle signierte Rechnungen per HMAC-SHA256 und prüfe <code>X-Webhook-Signature</code>-Webhooks in konstanter Zeit für USDT, USDC, USD1, DAI und goldgedecktes XAUT in 13 Netzwerken.",
+	"features_de": {
+		"0": "Keine Laufzeitabhängigkeiten (reines PHP 8.1+) mit Bludit-3.15/3.16-Autoloading und lokalisiertem Admin-Interface (EN/DE/ES/RU).",
+		"1": "Sichere <code>[paymos]</code>-Shortcodes mit strikter Prüfung gegen <code>checkout.paymos.io</code> und <code>pay.paymos.io</code>.",
+		"2": "Integrierter Webhook-Endpunkt mit konstanter HMAC-SHA256-Prüfung, Secret-Rotation und RFC-9457-ProblemDetails-Fehlern.",
+		"3": "Unterstützt 4 Stablecoins (USDT, USDC, USD1, DAI) und goldgedecktes XAUT in 13 Einzahlungsnetzwerken (1,0 % Gebühr, 0 % Paymos-Auszahlungsprovision)."
+	},
+	"description_es": "Acepta pagos en cripto en Bludit sin dependencias de Composer. Inserta botones de Paymos Checkout mediante shortcodes <code>[paymos]</code>, crea facturas firmadas con HMAC-SHA256 y verifica webhooks <code>X-Webhook-Signature</code> en tiempo constante para USDT, USDC, USD1, DAI y XAUT respaldado en oro en 13 redes.",
+	"features_es": {
+		"0": "Cero dependencias externas (PHP 8.1+ puro) con carga automática compatible con Bludit 3.15/3.16 e interfaz en EN/DE/ES/RU.",
+		"1": "Shortcodes <code>[paymos]</code> seguros validados estrictamente contra <code>checkout.paymos.io</code> y <code>pay.paymos.io</code>.",
+		"2": "Endpoint de webhooks integrado con verificación HMAC-SHA256 en tiempo constante, rotación de secretos y respuestas RFC 9457 ProblemDetails.",
+		"3": "Compatible con 4 stablecoins (USDT, USDC, USD1, DAI) y XAUT respaldado en oro en 13 redes de depósito (1,0 % de comisión, 0 % en retiros de Paymos)."
+	},
+	"description_ru": "Приём криптоплатежей в Bludit без сторонних зависимостей Composer. Встраивайте кнопки Paymos Checkout через шорткод <code>[paymos]</code>, создавайте инвойсы с подписью HMAC-SHA256 и проверяйте вебхуки <code>X-Webhook-Signature</code> за константное время для USDT, USDC, USD1, DAI и XAUT в 13 сетях.",
+	"features_ru": {
+		"0": "Ноль внешних зависимостей (чистый PHP 8.1+), совместимость с Bludit 3.15/3.16 и интерфейс админки на EN/DE/ES/RU.",
+		"1": "Шорткоды <code>[paymos]</code> со строгой проверкой ссылок на <code>checkout.paymos.io</code> и <code>pay.paymos.io</code>.",
+		"2": "Встроенный обработчик вебхуков с проверкой HMAC-SHA256 за константное время, ротацией секретов и ответами в формате RFC 9457 ProblemDetails.",
+		"3": "Поддержка 4 стейблкоинов (USDT, USDC, USD1, DAI) и обеспеченного золотом XAUT в 13 сетях (комиссия 1,0 %, 0 % комиссия Paymos на вывод)."
+	}
+}
