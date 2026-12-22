@@ -1,0 +1,11 @@
+{
+  "name": "Plandalf",
+  "version": "1.0.0",
+  "author_username": "plandalf",
+  "release_date": "2026-12-23",
+  "license": "MIT",
+  "price_usd": 0,
+  "download_url": "https://github.com/plandalf/bludit-plugin-plandalf/releases/download/v1.0.0/plandalf-1.0.0.zip",
+  "information_url": "https://plandalf.com/docs/websites/bludit",
+  "description": "Adds a buy button, a checkout or a countdown timer to your pages with a shortcode. Needs a Plandalf account, which is free for your first $2k in sales. Pages that use a shortcode load a script from Plandalf."
+}
