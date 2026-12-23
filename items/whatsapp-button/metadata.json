@@ -1,0 +1,43 @@
+{
+	"name": "WhatsApp Button",
+	"version": "1.0.0",
+	"author_username": "arabybot",
+	"release_date": "2026-12-23",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/arabybot/bludit-whatsapp-button/releases/download/1.0.0/whatsapp-button.zip",
+	"demo_url": "",
+	"information_url": "https://arabybot.com/services/whatsapp-chat-widget?lang=en",
+	"description": "A button in the corner of your site that opens a WhatsApp chat with you, with your working hours.",
+	"features": {
+		"0": "A plain link: no script, no tracking and no request to another server.",
+		"1": "The first message is already written and names the page the visitor is on.",
+		"2": "Outside your hours it says when you open again, or hides.",
+		"3": "Reads your number with Arabic digits too, and tells you when the country code is missing.",
+		"4": "The words stay readable on any color you choose, and on a phone only the mark shows."
+	},
+	"description_de": "Ein Button in der Ecke Ihrer Website, der einen WhatsApp-Chat mit Ihnen öffnet, mit Ihren Zeiten.",
+	"features_de": {
+		"0": "Ein einfacher Link: kein Skript, kein Tracking und keine Anfrage an einen anderen Server.",
+		"1": "Die erste Nachricht steht schon da und nennt die Seite, auf der der Besucher ist.",
+		"2": "Außerhalb Ihrer Zeiten sagt er, wann Sie wieder antworten, oder er verschwindet.",
+		"3": "Liest Ihre Nummer auch mit arabischen Ziffern und sagt Ihnen, wenn die Landesvorwahl fehlt.",
+		"4": "Der Text bleibt auf jeder Farbe lesbar, und auf dem Handy erscheint nur das Zeichen."
+	},
+	"description_es": "Un botón en la esquina de su sitio que abre un chat de WhatsApp con usted, con su horario.",
+	"features_es": {
+		"0": "Un simple enlace: sin scripts, sin rastreo y sin peticiones a otro servidor.",
+		"1": "El primer mensaje ya está escrito y nombra la página en la que está el visitante.",
+		"2": "Fuera de su horario dice cuándo vuelve a atender, o se oculta.",
+		"3": "También lee su número con cifras árabes y le avisa si falta el código de país.",
+		"4": "El texto se lee bien sobre cualquier color, y en el teléfono solo aparece el símbolo."
+	},
+	"description_ru": "Кнопка в углу сайта, которая открывает чат с вами в WhatsApp, с вашими часами работы.",
+	"features_ru": {
+		"0": "Обычная ссылка: без скриптов, слежения и запросов к чужим серверам.",
+		"1": "Первое сообщение уже написано и называет страницу, на которой находится посетитель.",
+		"2": "В нерабочее время пишет, когда вы снова отвечаете, или скрывается.",
+		"3": "Понимает номер и арабскими цифрами и подсказывает, если нет кода страны.",
+		"4": "Текст читается на любом выбранном цвете, а на телефоне виден только знак."
+	}
+}
