@@ -1,0 +1,43 @@
+{
+	"name": "Domain Expiry",
+	"version": "1.0.0",
+	"author_username": "arabyhost",
+	"release_date": "2026-12-23",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/arabyhost/bludit-domain-expiry/releases/download/1.0.0/domain-expiry.zip",
+	"demo_url": "",
+	"information_url": "https://arabyhost.com/en/guides/domain-expiry-monitoring/",
+	"description": "Shows when the domain and the SSL certificate of your site expire, and emails you before they do.",
+	"features": {
+		"0": "Reads the domain's date from its own registry over RDAP, with no key and no account.",
+		"1": "Reads the certificate as a visitor's browser sees it, and watches up to 25 addresses.",
+		"2": "One email 30, 14, 7 and 1 days before, or on the days you choose.",
+		"3": "Runs after the page has been sent, so no visitor waits for it.",
+		"4": "In English, Arabic, French, German, Spanish and Russian."
+	},
+	"description_de": "Zeigt, wann die Domain und das SSL-Zertifikat Ihrer Website ablaufen, und schreibt Ihnen vorher eine E-Mail.",
+	"features_de": {
+		"0": "Liest das Datum der Domain bei ihrer Registry über RDAP, ohne Schlüssel und ohne Konto.",
+		"1": "Liest das Zertifikat so, wie es der Browser eines Besuchers sieht, und beobachtet bis zu 25 Adressen.",
+		"2": "Eine E-Mail 30, 14, 7 und 1 Tag vorher oder an den Tagen, die Sie wählen.",
+		"3": "Läuft, nachdem die Seite gesendet wurde: Kein Besucher muss warten.",
+		"4": "Auf Deutsch, Englisch, Arabisch, Französisch, Spanisch und Russisch."
+	},
+	"description_es": "Muestra cuándo vencen el dominio y el certificado SSL de su sitio, y le escribe antes.",
+	"features_es": {
+		"0": "Lee la fecha del dominio en su propio registro mediante RDAP, sin clave ni cuenta.",
+		"1": "Lee el certificado tal como lo ve el navegador de un visitante, y vigila hasta 25 direcciones.",
+		"2": "Un correo 30, 14, 7 y 1 días antes, o en los días que usted elija.",
+		"3": "Funciona después de enviar la página, así que ningún visitante espera.",
+		"4": "En español, inglés, árabe, francés, alemán y ruso."
+	},
+	"description_ru": "Показывает, когда истекают домен и SSL-сертификат вашего сайта, и заранее присылает письмо.",
+	"features_ru": {
+		"0": "Дату домена берёт из его реестра по RDAP, без ключа и регистрации.",
+		"1": "Сертификат читает так, как его видит браузер посетителя; можно следить за 25 адресами.",
+		"2": "Одно письмо за 30, 14, 7 и 1 день или в выбранные вами дни.",
+		"3": "Работает после отправки страницы, поэтому посетители не ждут.",
+		"4": "На русском, английском, арабском, французском, немецком и испанском."
+	}
+}
