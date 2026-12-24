@@ -1,0 +1,17 @@
+{
+	"name": "Grades.com Reviews",
+	"version": "1.0.0",
+	"author_username": "grades-com",
+	"release_date": "2026-12-24",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/smart-sites/grades-reviews-bludit/archive/refs/tags/1.0.0.zip",
+	"demo_url": "https://www.grades.com/widgets",
+	"information_url": "https://github.com/smart-sites/grades-reviews-bludit",
+	"description": "Show your Google reviews and reviews from other sites on your Bludit site with a Grades.com review widget. Needs a Grades.com plan with Review Widgets.",
+	"features": {
+		"0": "Show the widget after each page, in the sidebar or at the end of every page, or call it from your theme.",
+		"1": "Only the widget settings are saved from the pasted code, never scripts.",
+		"2": "Reviews update on their own, with no API key."
+	}
+}
