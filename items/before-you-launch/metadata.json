@@ -1,0 +1,35 @@
+{
+	"name": "Before You Launch",
+	"version": "1.0.0",
+	"author_username": "launchyay",
+	"release_date": "2026-12-30",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/LaunchYay/bludit-before-launch/releases/latest",
+	"demo_url": "",
+	"information_url": "https://github.com/LaunchYay/bludit-before-launch",
+	"description": "Reads your pages and settings and names what visitors would trip over, before they do. Each finding links to the page or setting where it stands. It only reads: it changes nothing and asks nothing of any other server.",
+	"features": {
+		"0": "Finds what the installer left: the title BLUDIT, the example pages, and social links that still lead to the makers of Bludit.",
+		"1": "Finds links that lead to a draft, to a page that isn't published yet or isn't there, and to a category or tag without pages.",
+		"2": "Finds pictures and cover pictures that are gone, test addresses such as localhost, filler text and empty pages.",
+		"3": "Finds settings that keep people out: maintenance mode, a <code>robots.txt</code> that shuts out every search engine, a site address without https, a home page that is a draft.",
+		"4": "For administrators only, and nothing of it runs while visitors use your site. The interface is in English. Works with Bludit 3.19 to 3.22 and PHP 8.0 or newer."
+	},
+	"description_de": "Liest deine Seiten und Einstellungen und zeigt, worüber Besucher stolpern würden, bevor es passiert. Jeder Fund führt zu der Seite oder Einstellung, um die es geht. Das Plugin liest nur: Es ändert nichts und fragt keinen anderen Server.",
+	"features_de": {
+		"0": "Findet, was von der Installation übrig ist: den Titel BLUDIT, die Beispielseiten und Social-Media-Links, die noch zu den Machern von Bludit führen.",
+		"1": "Findet Links zu Entwürfen, zu Seiten, die noch nicht veröffentlicht sind oder nicht existieren, und zu Kategorien oder Tags ohne Seiten.",
+		"2": "Findet fehlende Bilder und Titelbilder, Testadressen wie localhost, Fülltext und leere Seiten.",
+		"3": "Findet Einstellungen, die Besucher aussperren: Wartungsmodus, eine <code>robots.txt</code>, die alle Suchmaschinen abweist, eine Adresse ohne https, eine Startseite, die noch ein Entwurf ist.",
+		"4": "Nur für Administratoren, und nichts davon läuft, während Besucher deine Website nutzen. Die Oberfläche ist auf Englisch. Für Bludit 3.19 bis 3.22 und PHP 8.0 oder neuer."
+	},
+	"description_es": "Lee tus páginas y ajustes y muestra con qué tropezarían tus visitantes, antes de que ocurra. Cada hallazgo enlaza a la página o al ajuste en cuestión. Solo lee: no cambia nada ni consulta ningún otro servidor.",
+	"features_es": {
+		"0": "Encuentra lo que dejó la instalación: el título BLUDIT, las páginas de ejemplo y los enlaces sociales que aún llevan a los creadores de Bludit.",
+		"1": "Encuentra enlaces a borradores, a páginas aún sin publicar o que no existen, y a categorías o etiquetas sin páginas.",
+		"2": "Encuentra imágenes y portadas perdidas, direcciones de prueba como localhost, texto de relleno y páginas vacías.",
+		"3": "Encuentra ajustes que dejan fuera a la gente: modo de mantenimiento, un <code>robots.txt</code> que rechaza a todos los buscadores, una dirección sin https, una portada que es un borrador.",
+		"4": "Solo para administradores, y nada se ejecuta mientras los visitantes usan tu sitio. La interfaz está en inglés. Funciona con Bludit 3.19 a 3.22 y PHP 8.0 o posterior."
+	}
+}
