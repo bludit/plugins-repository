@@ -1,0 +1,16 @@
+{
+	"name": "Automatio research",
+	"version": "1.0.0",
+	"author_username": "automatio",
+	"release_date": "2026-12-30",
+	"license": "MIT",
+	"price_usd": "0",
+	"download_url": "https://github.com/automatio-co/bludit-plugin-automatio/releases/download/v1.0.0/automatio.zip",
+	"information_url": "https://github.com/automatio-co/bludit-plugin-automatio",
+	"description": "Adds a research page to the admin panel. The Automatio agent searches the web, opens pages and answers with its sources, and one click saves an article as an unpublished draft. Needs an API key from automatio.ai; an account is free to start and each use spends credits.",
+	"features": {
+		"0": "Research a question and read the answer with its sources",
+		"1": "Write a draft article and save it as a draft in Bludit",
+		"2": "Check the statements of a text against public sources, or read one public page"
+	}
+}
