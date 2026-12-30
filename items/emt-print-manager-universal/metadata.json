@@ -1,0 +1,17 @@
+{
+  "name": "EMT Print Manager – Universal",
+  "version": "1.0.0",
+  "author_username": "vaclavbaloun",
+  "release_date": "2026-12-30",
+  "license": "MIT",
+  "price_usd": 3,
+  "download_url": "https://payhip.com/b/MF6gv",
+  "description": "Print individual Bludit posts and static pages in a clean A4 layout, with customizable header, footer, margins and page numbers. Includes Czech and English controls.",
+  "features": {
+    "0": "Separate print preview without website navigation.",
+    "1": "Configurable header color, same-site header image, footer and side margins (default 20 mm).",
+    "2": "Repeated page header and footer, optional page numbers in supported Chromium browsers (131+).",
+    "3": "Works without theme or core edits, SQL database or external services.",
+    "4": "Tested on Bludit 3.22.0 with BlogX, Alternative, Flavor, Popeye, BS5Docs and EMT Documents Library COMPACT."
+  }
+}
