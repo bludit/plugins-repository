@@ -6,7 +6,7 @@
 	"license": "MIT",
 	"price_usd": "0",
 	"download_url": "https://github.com/TaroSchenker/bludit-halfacowclub/releases/latest",
-	"demo_url": "https://halfacowclub.com/calculators/yield",
+	"demo_url": "",
 	"information_url": "https://github.com/TaroSchenker/bludit-halfacowclub",
 	"description": "Display a 100% standalone, offline US bulk beef share (1/8, 1/4, 1/2, whole cow), hanging-to-packaged yield (62.5%), cut breakdown, and chest/upright freezer space calculator widget in your Bludit sidebar or page hook. Zero external API requests, zero CDNs, and zero accounts required.",
 	"features": {
@@ -18,7 +18,7 @@
 	"description_de": "Zeigt einen vollständig eigenständigen Offline-Rechner für Rindfleisch-Anteile (1/8, 1/4, 1/2, Ganz), Schlachtgewicht-Ausbeute (62,5 %), Teilstücke und Gefrierschrank-Größe in der Bludit-Seitenleiste an – ohne externe APIs, ohne CDN und ohne Konto.",
 	"features_de": {
 		"0": "100 % eigenständig und offline: deterministische Ausbeute- (62,5 %), Zuschnitt- und Gefrierschrank-Berechnung ohne externe Anfragen.",
-		"1": "Unterstützt Achtel-, Viertel-, Halb- und Ganzrind-Anteile mit anpassbarem Schlachtgewicht, Kilopreis, Verarbeitung und Schlachtgebühr.",
+		"1": "Unterstützt Achtel-, Viertel-, Halb- und Ganzrind-Anteile mit anpassbarem Schlachtgewicht, Preis pro Pfund, Verarbeitung und Schlachtgebühr.",
 		"2": "Berechnet benötigten Platz in Gefriertruhe und Gefrierschrank sowie Hackfleisch, Steaks, Braten und weitere Teilstücke.",
 		"3": "Im Bludit-Admin konfigurierbar: Titel, Standard-Anteil, Preisvorgaben, helles oder dunkles Theme und Widget-Position."
 	},
