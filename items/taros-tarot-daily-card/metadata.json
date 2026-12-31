@@ -6,7 +6,7 @@
 	"license": "MIT",
 	"price_usd": "0",
 	"download_url": "https://github.com/TaroSchenker/bludit-taros-tarot/releases/latest",
-	"demo_url": "https://tarostarot.com/daily-tarot",
+	"demo_url": "",
 	"information_url": "https://github.com/TaroSchenker/bludit-taros-tarot",
 	"description": "Display a 100% offline 78-card Rider-Waite-Smith daily tarot card widget in your Bludit sidebar. All 22 Major Arcana and 56 Minor Arcana cards, upright and reversed keywords, and core meanings are bundled locally in JSON with zero external API requests, zero CDNs, and zero accounts required.",
 	"features": {
